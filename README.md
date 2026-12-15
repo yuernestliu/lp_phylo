@@ -2,6 +2,8 @@
 
 Code and data for *Structural Compression for Phylogenetic Inference under Alignment Instability and Indel-Rich Evolution*, a manuscript submitted to *Entropy*.
 
+The [Entropy revision data archive](entropy_revision_data.zip) contains the updated simulation scores and paired tests, plus the progressiveMauve results. The [file guide](revision/README.md) maps the archive contents to the revised manuscript and supplementary tables.
+
 ## Quick Start
 
 The recommended manuscript-facing entry point is:
