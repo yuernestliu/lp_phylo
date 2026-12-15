@@ -1,6 +1,6 @@
 # lp_phylo
 
-Associated code for a manuscript on using Ladderpath-derived structural signals for phylogenetic inference.
+Code and data for *Structural Compression for Phylogenetic Inference under Alignment Instability and Indel-Rich Evolution*, a manuscript submitted to *Entropy*.
 
 ## Quick Start
 
@@ -119,6 +119,6 @@ The core Ladderpath implementation is aligned with [`yuernestliu/lppack`](https:
 
 ## Manuscript Association
 
-This repository is intended to support the analyses and reproducible code examples associated with the Ladderpath phylogenetics manuscript. Until the manuscript is formally published, cite this repository as associated code for the submitted or in-preparation manuscript.
+When citing this repository, identify it as the code and data accompanying *Structural Compression for Phylogenetic Inference under Alignment Instability and Indel-Rich Evolution* and include the GitHub commit used.
 
 When using the underlying Ladderpath implementation independently of this manuscript workflow, please also refer to [`yuernestliu/lppack`](https://github.com/yuernestliu/lppack).
